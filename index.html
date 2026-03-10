@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Carry The Style</title>
+
+<style>
+
+body{
+font-family: Arial, sans-serif;
+margin:0;
+background:#fff0f6;
+}
+
+/* header */
+
+header{
+background:#ff4d8d;
+color:white;
+text-align:center;
+padding:20px;
+font-size:28px;
+font-weight:bold;
+}
+
+/* navigation */
+
+nav{
+display:flex;
+justify-content:center;
+gap:20px;
+background:#ffd6e7;
+padding:10px;
+flex-wrap:wrap;
+}
+
+nav a{
+text-decoration:none;
+color:#333;
+font-weight:bold;
+}
+
+/* section */
+
+section{
+padding:30px;
+}
+
+.section-title{
+font-size:24px;
+margin-bottom:20px;
+color:#ff2e7a;
+}
+
+/* products */
+
+.products{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(200px,1fr));
+gap:20px;
+}
+
+.product{
+background:white;
+border-radius:10px;
+padding:10px;
+text-align:center;
+box-shadow:0 2px 10px rgba(0,0,0,0.1);
+}
+
+.product img{
+width:100%;
+border-radius:8px;
+}
+
+.price{
+font-weight:bold;
+margin:10px 0;
+}
+
+button{
+background:#25D366;
+color:white;
+border:none;
+padding:10px 15px;
+border-radius:6px;
+cursor:pointer;
+}
+
+/* footer */
+
+footer{
+text-align:center;
+padding:20px;
+background:#ffd6e7;
+margin-top:20px;
+}
+
+/* mobile friendly */
+
+@media(max-width:600px){
+
+header{
+font-size:22px;
+}
+
+.section-title{
+font-size:20px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+
+<header>
+Carry The Style
+</header>
+
+<nav>
+<a href="#indian">Indian Clothes</a>
+<a href="#western">Western Clothes</a>
+<a href="#undergarments">Undergarments</a>
+</nav>
+
+<!-- INDIAN -->
+
+<section id="indian">
+
+<div class="section-title">Indian Clothes</div>
+
+<div class="products">
+
+<div class="product">
+<img src="indian1.jpg">
+<div>Beautiful Kurti</div>
+<div class="price">₹450</div>
+
+<button onclick="order('Beautiful Kurti')">
+Order on WhatsApp
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- WESTERN -->
+
+<section id="western">
+
+<div class="section-title">Western Clothes</div>
+
+<div class="products">
+
+<div class="product">
+<img src="western1.jpg">
+<div>Stylish Top</div>
+<div class="price">₹350</div>
+
+<button onclick="order('Stylish Top')">
+Order on WhatsApp
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<!-- UNDERGARMENTS -->
+
+<section id="undergarments">
+
+<div class="section-title">Undergarments</div>
+
+<div class="products">
+
+<div class="product">
+<img src="under1.jpg">
+<div>Comfort Bra</div>
+<div class="price">₹250</div>
+
+<button onclick="order('Comfort Bra')">
+Order on WhatsApp
+</button>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+Contact on WhatsApp: +91 9910720122
+
+</footer>
+
+<script>
+
+function order(product){
+
+let phone="919910720122"
+
+let message="Hello, I want to order: "+product
+
+let url="https://wa.me/"+phone+"?text="+encodeURIComponent(message)
+
+window.open(url)
+
+}
+
+</script>
+
+</body>
+</html>
